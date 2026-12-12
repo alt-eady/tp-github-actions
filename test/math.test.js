@@ -4,7 +4,7 @@ const { add, multiply } = require("../src/math");
 
 describe("Fonctions mathématiques", () => {
   it("additionne deux nombres positifs", () => {
-    assert.strictEqual(add(2, 3), 6);
+    assert.strictEqual(add(2, 3), 5);
   });
 
   it("multiplie deux nombres", () => {
